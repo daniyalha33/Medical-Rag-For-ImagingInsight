@@ -1,0 +1,24 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.0
+pydantic-settings==2.5.2
+
+# Groq (free LLM API)
+groq==0.11.0
+
+# HuggingFace embeddings (runs locally, no API key)
+sentence-transformers==3.1.1
+torch==2.6.0          # CPU-only is fine
+
+# Supabase
+supabase==2.9.0
+
+# PDF parsing
+pymupdf4llm==0.0.17
+tiktoken==0.8.0
+
+# Web search
+tavily-python==0.5.0
+
+# File handling
+python-multipart==0.0.12
